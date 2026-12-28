@@ -6,7 +6,12 @@ This package is an evaluation harness. It does not train models, build features,
 
 Source repository: [github.com/Kingpin139/leakfree-fraudeval](https://github.com/Kingpin139/leakfree-fraudeval)
 
-Public methodology notebook: [RB-GNN+: Leak-Free Fraud Ablations & Residuals](https://www.kaggle.com/code/tanvirmahtab139/rb-gnn-leak-free-fraud-ablations-residuals)
+## Related public resources
+
+- Public methodology notebook (Kaggle, v2): [RB-GNN+: Leak-Free Fraud Ablations & Residuals](https://www.kaggle.com/code/tanvirmahtab139/rb-gnn-leak-free-fraud-ablations-residuals)
+- RB-GNN+ model card (Hugging Face): [Kingpin139/rb-gnn-plus-fraud-detection](https://huggingface.co/Kingpin139/rb-gnn-plus-fraud-detection)
+- RB-GNN+ product / API gateway (GitHub): [Kingpin139/rb-gnn-plus-product](https://github.com/Kingpin139/rb-gnn-plus-product)
+- Kaggle profile: [tanvirmahtab139](https://www.kaggle.com/tanvirmahtab139)
 
 ## Evaluation protocol
 
